@@ -39,32 +39,51 @@ export default function Experience() {
           <p className="text-base md:text-lg text-muted-foreground">My professional journey</p>
         </div>
 
-        <div className="space-y-4 sm:space-y-6 lg:space-y-8">
+
+        <div className="space-y-4 sm:space-y-5 lg:space-y-6">
           {experiences.map((exp, index) => (
             <div
               key={index}
-              className="group relative p-6 md:p-8 rounded-xl bg-background border border-cyan-500/20 hover:border-cyan-500/50 transition-all duration-300 overflow-hidden"
+              className="group relative min-w-0 p-4 sm:p-5 md:p-6 lg:p-8 rounded-xl bg-background border border-cyan-500/20 hover:border-cyan-500/50 transition-all duration-300 overflow-hidden"
             >
-              <div className="absolute top-0 left-0 w-1 h-full bg-linear-to-b from-cyan-500 to-blue-500 transform group-hover:w-2 transition-all duration-300"></div>
+              {/* Left Accent */}
+              <div className="absolute top-0 left-0 w-1 h-full bg-linear-to-b from-cyan-500 to-blue-500 group-hover:w-1.5 transition-all duration-300"></div>
 
-              <div className="pl-0 md:pl-6">
-                <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
-                  <div>
-                    <h3 className="text-2xl font-bold text-cyan-400 group-hover:text-cyan-300 transition-colors">
+              <div className="pl-3 sm:pl-4 md:pl-5">
+                {/* Header */}
+                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 sm:gap-4 mb-4">
+                  <div className="min-w-0">
+                    <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-cyan-400 group-hover:text-cyan-300 transition-colors break-words">
                       {exp.title}
                     </h3>
-                    <p className="text-lg text-foreground mt-1">{exp.company}</p>
+
+                    <p className="text-base sm:text-lg text-foreground mt-1 break-words">
+                      {exp.company}
+                    </p>
                   </div>
-                  <span className="text-sm text-muted-foreground font-semibold">{exp.year}</span>
+
+                  <span className="text-xs sm:text-sm text-muted-foreground font-semibold shrink-0">
+                    {exp.year}
+                  </span>
                 </div>
+
+                {/* Projects */}
                 {exp.projects && (
-                  <p className="text-muted-foreground">Worked On: {exp.projects}</p>
+                  <p className="text-sm sm:text-base text-muted-foreground mb-2 break-words">
+                    <span className="font-semibold text-foreground">Worked On:</span>{" "}
+                    {exp.projects}
+                  </p>
                 )}
-                <p className="text-muted-foreground">{exp.description}</p>
+
+                {/* Description */}
+                <p className="text-sm sm:text-base text-muted-foreground leading-relaxed break-words">
+                  {exp.description}
+                </p>
               </div>
             </div>
           ))}
         </div>
+
       </div>
     </section>
   );

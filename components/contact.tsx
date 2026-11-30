@@ -71,34 +71,51 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
+
+    <section
+      id="contact"
+      className="scroll-mt-20 py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8"
+    >
       <div className="max-w-6xl mx-auto">
 
         {/* Title */}
-        <div className="text-center mb-8 md:mb-12 lg:mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-2 md:mb-4">Get In Touch</h2>
-          <p className="text-base md:text-lg text-muted-foreground">Let's discuss your next project</p>
+        <div className="text-center mb-8 sm:mb-10 lg:mb-14">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-2 sm:mb-3">
+            Get In Touch
+          </h2>
+          <p className="text-sm sm:text-base md:text-lg text-muted-foreground">
+            Let's discuss your next project
+          </p>
         </div>
 
-        {/* Contact Info Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
-          <a href="mailto:shresthakhya7@gmail.com" className="block hover:scale-[1.02] transition-all duration-300">
-            <div className="p-6 rounded-xl bg-primary/10 border border-cyan-500/20 cursor-pointer hover:bg-primary/20 transition">
-              <div className="w-12 h-12 rounded-lg bg-cyan-500/20 border border-cyan-500/30 flex items-center justify-center mb-4">
-                <Mail className="text-cyan-400" size={24} />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6 mb-10 sm:mb-12 lg:mb-14">
+          <a
+            href="mailto:shresthakhya7@gmail.com"
+            className="group block min-w-0 hover:-translate-y-1 transition-transform duration-300"
+          >
+            <div className="h-full p-4 sm:p-5 lg:p-6 rounded-xl bg-primary/10 border border-cyan-500/20 hover:border-cyan-500/50 hover:bg-primary/20 transition-all duration-300">
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-lg bg-cyan-500/20 border border-cyan-500/30 flex items-center justify-center mb-3 sm:mb-4">
+                <Mail className="text-cyan-400" size={22} />
               </div>
-              <h3 className="text-lg font-bold mb-2">Email</h3>
-              <p className="text-muted-foreground">shresthakhya7@gmail.com</p>
+              <h3 className="text-base sm:text-lg font-bold mb-2">Email</h3>
+              <p className="text-sm sm:text-base text-muted-foreground break-all">
+                shresthakhya7@gmail.com
+              </p>
             </div>
           </a>
 
-          <a href="tel:+9779866316333" className="block hover:scale-[1.02] transition-all duration-300">
-            <div className="p-6 rounded-xl bg-primary/10 border border-cyan-500/20 cursor-pointer hover:bg-primary/20 transition">
-              <div className="w-12 h-12 rounded-lg bg-cyan-500/20 border border-cyan-500/30 flex items-center justify-center mb-4">
-                <Phone className="text-cyan-400" size={24} />
+          <a
+            href="tel:+9779866316333"
+            className="group block min-w-0 hover:-translate-y-1 transition-transform duration-300"
+          >
+            <div className="h-full p-4 sm:p-5 lg:p-6 rounded-xl bg-primary/10 border border-cyan-500/20 hover:border-cyan-500/50 hover:bg-primary/20 transition-all duration-300">
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-lg bg-cyan-500/20 border border-cyan-500/30 flex items-center justify-center mb-3 sm:mb-4">
+                <Phone className="text-cyan-400" size={22} />
               </div>
-              <h3 className="text-lg font-bold mb-2">Phone</h3>
-              <p className="text-muted-foreground">+977 9866316333</p>
+              <h3 className="text-base sm:text-lg font-bold mb-2">Phone</h3>
+              <p className="text-sm sm:text-base text-muted-foreground">
+                +977 9866316333
+              </p>
             </div>
           </a>
 
@@ -106,81 +123,107 @@ export default function Contact() {
             href="https://www.google.com/maps/search/?api=1&query=Madhyapur+Thimi+Bhaktapur"
             target="_blank"
             rel="noopener noreferrer"
-            className="block hover:scale-[1.02] transition-all duration-300"
+            className="group block min-w-0 sm:col-span-2 lg:col-span-1 hover:-translate-y-1 transition-transform duration-300"
           >
-            <div className="p-6 rounded-xl bg-primary/10 border border-cyan-500/20 cursor-pointer hover:bg-primary/20 transition">
-              <div className="w-12 h-12 rounded-lg bg-cyan-500/20 border border-cyan-500/30 flex items-center justify-center mb-4">
-                <MapPin className="text-cyan-400" size={24} />
+            <div className="h-full p-4 sm:p-5 lg:p-6 rounded-xl bg-primary/10 border border-cyan-500/20 hover:border-cyan-500/50 hover:bg-primary/20 transition-all duration-300">
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-lg bg-cyan-500/20 border border-cyan-500/30 flex items-center justify-center mb-3 sm:mb-4">
+                <MapPin className="text-cyan-400" size={22} />
               </div>
-              <h3 className="text-lg font-bold mb-2">Location</h3>
-              <p className="text-muted-foreground">Madhyapur Thimi, Bhaktapur</p>
+              <h3 className="text-base sm:text-lg font-bold mb-2">Location</h3>
+              <p className="text-sm sm:text-base text-muted-foreground">
+                Madhyapur Thimi, Bhaktapur
+              </p>
             </div>
           </a>
         </div>
 
-        {/* Contact Form */}
-        <div className="max-w-2xl mx-auto">
-          <div className="p-8 md:p-12 rounded-xl bg-primary/10 border border-cyan-500/20">
-            <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
+        <div className="w-full max-w-2xl mx-auto">
+          <div className="p-4 sm:p-6 md:p-8 lg:p-10 rounded-xl bg-primary/10 border border-cyan-500/20">
+            <form
+              onSubmit={handleSubmit(onSubmit)}
+              className="space-y-4 sm:space-y-5 lg:space-y-6"
+            >
 
-              {/* Name */}
               <div>
-                <label className="block text-sm font-medium mb-2">Name</label>
+                <label className="block text-sm font-medium mb-2">
+                  Name
+                </label>
                 <input
                   {...register("name")}
                   placeholder="Your name"
-                  className="w-full px-4 py-3 rounded-lg bg-background border border-cyan-500/20"
+                  className="w-full min-w-0 px-3 sm:px-4 py-3 text-sm sm:text-base rounded-lg bg-background border border-cyan-500/20 outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/30 transition-colors"
                 />
-                {errors.name && <p className="text-red-500 text-sm pt-2">{errors.name.message}</p>}
+                {errors.name && (
+                  <p className="text-red-500 text-sm pt-2">
+                    {errors.name.message}
+                  </p>
+                )}
               </div>
 
-              {/* Email */}
               <div>
-                <label className="block text-sm font-medium mb-2">Email</label>
+                <label className="block text-sm font-medium mb-2">
+                  Email
+                </label>
                 <input
                   type="email"
                   {...register("email")}
                   placeholder="Your email"
-                  className="w-full px-4 py-3 rounded-lg bg-background border border-cyan-500/20"
+                  className="w-full min-w-0 px-3 sm:px-4 py-3 text-sm sm:text-base rounded-lg bg-background border border-cyan-500/20 outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/30 transition-colors"
                 />
-                {errors.email && <p className="text-red-500 text-sm pt-2">{errors.email.message}</p>}
+                {errors.email && (
+                  <p className="text-red-500 text-sm pt-2">
+                    {errors.email.message}
+                  </p>
+                )}
               </div>
 
-              {/* Number */}
               <div>
-                <label className="block text-sm font-medium mb-2">Phone Number</label>
+                <label className="block text-sm font-medium mb-2">
+                  Phone Number
+                </label>
                 <input
                   type="tel"
                   {...register("number")}
                   placeholder="Your phone number"
-                  className="w-full px-4 py-3 rounded-lg bg-background border border-cyan-500/20"
+                  className="w-full min-w-0 px-3 sm:px-4 py-3 text-sm sm:text-base rounded-lg bg-background border border-cyan-500/20 outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/30 transition-colors"
                 />
-                {errors.number && <p className="text-red-500 text-sm pt-2">{errors.number.message}</p>}
+                {errors.number && (
+                  <p className="text-red-500 text-sm pt-2">
+                    {errors.number.message}
+                  </p>
+                )}
               </div>
 
-              {/* Message */}
               <div>
-                <label className="block text-sm font-medium mb-2">Message</label>
+                <label className="block text-sm font-medium mb-2">
+                  Message
+                </label>
                 <textarea
-                  rows={6}
+                  rows={5}
                   {...register("message")}
                   placeholder="Your message"
-                  className="w-full px-4 py-3 rounded-lg bg-background border border-cyan-500/20 resize-none"
+                  className="w-full min-w-0 px-3 sm:px-4 py-3 text-sm sm:text-base rounded-lg bg-background border border-cyan-500/20 outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/30 resize-y min-h-32 transition-colors"
                 />
-                {errors.message && <p className="text-red-500 text-sm pt-2">{errors.message.message}</p>}
+                {errors.message && (
+                  <p className="text-red-500 text-sm pt-2">
+                    {errors.message.message}
+                  </p>
+                )}
               </div>
 
               {allFieldsFilled && (
-                <ReCAPTCHA
-                  ref={recaptchaRef}
-                  sitekey={process.env.NEXT_PUBLIC_ReCAPTCHA_SITE_KEY!}
-                  onChange={() => setVerified(true)}
-                />
+                <div className="w-full overflow-x-auto">
+                  <ReCAPTCHA
+                    ref={recaptchaRef}
+                    sitekey={process.env.NEXT_PUBLIC_ReCAPTCHA_SITE_KEY!}
+                    onChange={() => setVerified(true)}
+                  />
+                </div>
               )}
 
               <button
                 type="submit"
-                className="w-full px-6 py-3 bg-cyan-500 text-black font-semibold rounded-lg hover:bg-cyan-400 cursor-pointer"
+                className="w-full px-5 py-3 sm:py-3.5 text-sm sm:text-base bg-cyan-500 text-black font-semibold rounded-lg hover:bg-cyan-400 active:scale-[0.99] transition-all duration-200 cursor-pointer"
               >
                 Send Message
               </button>
@@ -190,5 +233,6 @@ export default function Contact() {
 
       </div>
     </section>
+
   );
 }
