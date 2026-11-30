@@ -3,7 +3,7 @@ export default function Experience() {
     {
       title: 'Junior Frontend Developer (Remote)',
       company: 'Neputer Tech',
-      year: 'Dec 2025 - Present',
+      year: 'Dec 2025 - Nov 2026',
       projects: 'Medhey, Kailash Journey, Orrog',
       description: 'Built responsive and user-friendly web interfaces for project-based requirements.'
     },
