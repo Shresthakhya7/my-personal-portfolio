@@ -6,6 +6,14 @@ import { useState } from 'react';
 export default function Projects() {
   const projects = [
     {
+      title: 'ShopEase',
+      description: 'A full-stack e-commerce platform that allows users to browse products, manage shopping carts, place orders, make payments through eSewa or cash on delivery, and manage products, customers, and deliveries through role-based dashboards.',
+      tags: ['Next.js', 'React', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'REST APIs'],
+      image: '/shopease.png',
+      github: 'https://github.com/Shresthakhya7/shopease-frontend',
+      live: 'https://shopease-frontend-sand.vercel.app/',
+    },
+    {
       title: 'Booking System Dashboard',
       description: 'A modern Next.js + TypeScript service-booking marketplace for browsing services, checking availability, scheduling appointments, and managing bookings through a mock API.',
       tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Lucide React', 'React Hooks', 'Mock API'],
